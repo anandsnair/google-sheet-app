@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# E*TRADE OAuth token (often under ~/.config; also ignore if copied locally)
+oauth_tokens.json
+
+# Google Cloud service account keys — contain private_key; never commit
+ivory-link-*.json
+service-account*.json
+*credentials*.json
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# Local env files
+.env
+.env.*
